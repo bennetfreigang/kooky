@@ -31,6 +31,14 @@ Some functions might not yet be implemented on some platforms.
 
 PRs more than welcome.
 
+### Zen on macOS
+
+Import `github.com/browserutils/kooky/browser/zen` to register the Zen finder,
+then select stores whose `Browser()` is `zen` when traversing cookie stores.
+The finder uses Zen's `profiles.ini` in its macOS configuration directory and
+reuses the Firefox readers for SQLite and session cookies. Relative and absolute
+profile paths are supported. Other platforms are not implemented yet.
+
 ## Example usage
 
 ### Any Browser - Cookie Filter Usage
